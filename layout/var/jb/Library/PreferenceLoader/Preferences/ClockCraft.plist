@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>entry</key><dict><key>label</key><string>ClockCraft</string><key>cell</key><string>PSLinkCell</string></dict>
+<key>items</key><array>
+ <dict><key>cell</key><string>PSGroupCell</string><key>label</key><string>Часы</string></dict>
+ <dict><key>cell</key><string>PSSwitchCell</string><key>label</key><string>Включить</string><key>key</key><string>enabled</string><key>default</key><true/><key>defaults</key><string>com.user.clockcraft</string><key>PostNotification</key><string>com.user.clockcraft/reload</string></dict>
+ <dict><key>cell</key><string>PSLinkListCell</string><key>label</key><string>Растяжение</string><key>key</key><string>preset</string><key>default</key><integer>0</integer><key>defaults</key><string>com.user.clockcraft</string><key>PostNotification</key><string>com.user.clockcraft/reload</string>
+  <key>detail</key><string>PSListItemsController</string>
+  <key>validTitles</key><array><string>Обычные</string><string>Чуть вытянутые</string><string>Наполовину</string><string>Полностью вытянутые</string><string>Свой (слайдеры)</string></array>
+  <key>validValues</key><array><integer>0</integer><integer>1</integer><integer>2</integer><integer>3</integer><integer>4</integer></array></dict>
+ <dict><key>cell</key><string>PSGroupCell</string><key>label</key><string>Свой размер (если выбран «Свой»)</string></dict>
+ <dict><key>cell</key><string>PSSliderCell</string><key>key</key><string>scaleX</string><key>default</key><real>1.0</real><key>min</key><real>0.6</real><key>max</key><real>1.6</real><key>showValue</key><true/><key>defaults</key><string>com.user.clockcraft</string><key>PostNotification</key><string>com.user.clockcraft/reload</string></dict>
+ <dict><key>cell</key><string>PSSliderCell</string><key>key</key><string>scaleY</string><key>default</key><real>1.0</real><key>min</key><real>0.6</real><key>max</key><real>2.2</real><key>showValue</key><true/><key>defaults</key><string>com.user.clockcraft</string><key>PostNotification</key><string>com.user.clockcraft/reload</string></dict>
+ <dict><key>cell</key><string>PSGroupCell</string><key>label</key><string>Матовость и цвет</string></dict>
+ <dict><key>cell</key><string>PSSliderCell</string><key>key</key><string>tintAlpha</string><key>default</key><real>0.25</real><key>min</key><real>0.0</real><key>max</key><real>0.8</real><key>showValue</key><true/><key>defaults</key><string>com.user.clockcraft</string><key>PostNotification</key><string>com.user.clockcraft/reload</string></dict>
+ <dict><key>cell</key><string>PSLinkListCell</string><key>label</key><string>Цвет</string><key>key</key><string>color</string><key>default</key><integer>0</integer><key>defaults</key><string>com.user.clockcraft</string><key>PostNotification</key><string>com.user.clockcraft/reload</string>
+  <key>detail</key><string>PSListItemsController</string>
+  <key>validTitles</key><array><string>Белый</string><string>Чёрный</string><string>Синий</string><string>Розовый</string><string>Зелёный</string><string>Оранжевый</string></array>
+  <key>validValues</key><array><integer>0</integer><integer>1</integer><integer>2</integer><integer>3</integer><integer>4</integer><integer>5</integer></array></dict>
+</array><key>title</key><string>ClockCraft</string></dict></plist>
